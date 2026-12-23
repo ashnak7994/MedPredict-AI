@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Details - MedPredict AI</title>
+</head>
+<body>
+    <h1>MedPredict AI</h1>
+    <h2>Medical Report Details</h2>
+
+    <p><strong>Patient Name:</strong> {{ report.patient_name }}</p>
+    <p><strong>Report Title:</strong> {{ report.report_title }}</p>
+    <p><strong>Report Type:</strong> {{ report.report_type }}</p>
+    <p><strong>Report Date:</strong> {{ report.report_date }}</p>
+    <p><strong>Description:</strong> {{ report.description }}</p>
+
+    <a href="{% url 'report-update' report.pk %}">Edit Report</a>
+
+    <br><br>
+
+    <a href="{% url 'report-list' %}">Back to Reports</a>
+</body>
+</html>

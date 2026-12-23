@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medical Reports - MedPredict AI</title>
+</head>
+<body>
+    <h1>MedPredict AI</h1>
+    <h2>Medical Reports</h2>
+
+    <a href="{% url 'report-create' %}">+ Add New Report</a>
+
+    <hr>
+
+    {% if reports %}
+        <table border="1" cellpadding="10">
+            <tr>
+                <th>Patient Name</th>
+                <th>Report Title</th>
+                <th>Report Type</th>
+                <th>Report Date</th>
+                <th>Actions</th>
+            </tr>
+
+            {% for report in reports %}
+            <tr>
+                <td>{{ report.patient_name }}</td>
+                <td>{{ report.report_title }}</td>
+                <td>{{ report.report_type }}</td>
+                <td>{{ report.report_date }}</td>
+                <td>
+                    <a href="{% url 'report-detail' report.pk %}">View</a> |
+                    <a href="{% url 'report-update' report.pk %}">Edit</a> |
+                    <a href="{% url 'report-delete' report.pk %}">Delete</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+    {% else %}
+        <p>No medical reports available.</p>
+    {% endif %}
+
+</body>
+</html>

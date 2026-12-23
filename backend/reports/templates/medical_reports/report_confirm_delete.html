@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Report - MedPredict AI</title>
+</head>
+<body>
+    <h1>MedPredict AI</h1>
+    <h2>Delete Medical Report</h2>
+
+    <p>
+        Are you sure you want to delete
+        <strong>{{ report.report_title }}</strong>?
+    </p>
+
+    <form method="POST">
+        {% csrf_token %}
+        <button type="submit">Yes, Delete</button>
+    </form>
+
+    <br>
+
+    <a href="{% url 'report-list' %}">Cancel</a>
+</body>
+</html>

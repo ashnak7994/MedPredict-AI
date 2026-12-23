@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title }} - MedPredict AI</title>
+</head>
+<body>
+    <h1>MedPredict AI</h1>
+    <h2>{{ title }}</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">Save Report</button>
+    </form>
+
+    <br>
+
+    <a href="{% url 'report-list' %}">Back to Reports</a>
+</body>
+</html>

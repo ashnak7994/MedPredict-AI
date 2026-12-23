@@ -18,3 +18,10 @@ db.sqlite3
 
 # IDE settings
 .vscode/
+
+# Uploaded media files
+media/
+
+# Temporary testing files
+/sample_report.pdf
+/test.txt

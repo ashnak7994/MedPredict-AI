@@ -7,6 +7,11 @@ class MedicalReport(models.Model):
     report_type = models.CharField(max_length=100)
     report_date = models.DateField()
     description = models.TextField(blank=True)
+    file = models.FileField(
+    upload_to='medical_reports/',
+    blank=True,
+    null=True
+    )
     created_at = models.DateTimeField(auto_now_add=True)
 
     def __str__(self):

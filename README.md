@@ -22,11 +22,13 @@ MedPredict AI is an academic software prototype designed to manage medical docum
 - Django
 - Django REST Framework
 - SQLite
+- React.js
+- Vite
+- Axios
 - HTML
 - CSS
 
 **Planned Technologies**
-- React.js
 - PostgreSQL
 - OpenCV
 - Tesseract OCR
@@ -47,11 +49,13 @@ MedPredict AI is an academic software prototype designed to manage medical docum
 
 - **Week 1:** Project planning, requirement analysis, architecture design and environment setup.
 - **Week 2:** Django project setup, application creation, basic views and HTML templates.
-- **Week 3:** Database model creation, migrations, Django admin configuration and Medical Report CRUD operations (Create, Read, Update and Delete).
+- **Week 3:** Database model creation, migrations, Django admin configuration and Medical Report CRUD operations.
 - **Week 4:** Django REST Framework integration, REST API development, medical report file uploads, media storage and basic file validation.
+- **Week 5:** React frontend development, dashboard creation, Axios integration, Django API connectivity, medical report upload, file viewing, deletion and responsive UI design.
 
 #### Current Implementation
 
+**Backend**
 - Django backend successfully configured.
 - MedicalReport database model created.
 - SQLite database configured for local development.
@@ -60,16 +64,28 @@ MedPredict AI is an academic software prototype designed to manage medical docum
 - REST API developed using Django REST Framework.
 - API supports CRUD operations for medical reports.
 - PDF and image file uploads supported (PDF, JPG, JPEG and PNG).
-- Uploaded files are stored in the backend media directory.
 - Basic file extension and 10 MB size validation implemented.
+- Uploaded files are stored in the backend media directory.
+- Associated uploaded files are deleted when their report is deleted through the API.
+
+**Frontend**
+- React dashboard developed using Vite.
+- Axios configured for backend API communication.
+- React frontend successfully connected to Django REST API.
+- Medical report records fetched and displayed dynamically.
+- Dashboard displays the total number of reports.
+- Medical report upload form implemented.
+- Uploaded medical reports can be opened from the dashboard.
+- Delete functionality implemented with confirmation.
+- Success and error messages implemented for upload and deletion.
+- Responsive layout implemented for desktop, tablet and mobile screens.
 
 **API Endpoint:**
 
 `http://127.0.0.1:8000/api/medical-reports/`
 
-#### Upcoming Development
+### Upcoming Development
 
-- **Week 5:** React frontend development and API integration.
 - **Week 6:** OCR processing using Tesseract.
 - **Week 7:** Pretrained medical image model exploration and integration.
 - **Week 8:** Testing, integration, documentation and final demonstration.
